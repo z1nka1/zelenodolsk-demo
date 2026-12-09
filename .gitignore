@@ -1,0 +1,32 @@
+# Secrets & Environment
+.env
+.env.*
+
+# Virtual environment & Python cache
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Runtime data, DB, logs, exports, Telegram sessions
+db/
+logs/
+exports/
+sessions/
+*.session
+*.session-journal
+*.db
+*.sqlite3
+*.log
+*.csv
+
+# Local automation codebase (keep public GitHub Pages repo clean with demo sites only)
+scraper/
+generator/
+outreach/
+templates/
+config.py
+main.py
+requirements.txt
+.vscode/
+.idea/
